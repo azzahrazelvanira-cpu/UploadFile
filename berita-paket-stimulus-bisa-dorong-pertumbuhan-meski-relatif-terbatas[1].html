@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#" style="font-size:30px">Menit.com</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNews" aria-controls="navbarNews" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNews">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Nasional</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Internasional</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Olahraga</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Teknologi</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Hiburan</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- MARQUEE BAR -->
+  <div class="bg-danger text-white py-2">
+    <div class="container d-flex justify-content-between align-items-center">
+      <marquee behavior="scroll" direction="left" class="fw-semibold">
+        [Populer] Paket stimulus bisa di dorong pertumbuhan meski relatif terbatas.
+   </marquee>
+      <div id="clock" class="fw-bold px-2 text-end" style="width:300px"></div>
+    </div>
+  </div>
+  
+  <script>
+    // Menampilkan jam real-time
+    setInterval(() => {
+      const now = new Date();
+      document.getElementById('clock').textContent = now.toLocaleString('id-ID');
+    }, 1000);
+  </script>
+  
+  <div class="container">
+      <div class="row">
+          <div class="col-md-8">
+              <h3>Paket stimulus bisa di dorong pertumbuhan meski relatif terbatas.</h3>
+              <small>Kamis, 16 Oktober 2025 07:00:00 By.Admin</small>
+              <img src="images/gambarbke4.jpg" class="img-thumbnail" alt="Kebijakan Ekonomi Baru 2025">
+           <p>Pernyataan tersebut mengacu pada pandangan ekonom yang menilai paket stimulus ekonomi dapat mendorong pertumbuhan ekonomi, namun dorongannya tidak akan terlalu besar. Stimulus ini bertujuan untuk menjaga daya beli dan mendorong aktivitas ekonomi, tetapi efektivitasnya akan bergantung pada berbagai faktor seperti implementasi dan kondisi ekonomi secara keseluruhan.</p>
+           <p>Poin-poin penting
+
+Dukungan terhadap pertumbuhan: 
+
+Stimulus ekonomi dirancang untuk memberikan dorongan pada pertumbuhan ekonomi, terutama dengan menjaga daya beli masyarakat dan mendorong konsumsi. 
+
+Dampak terbatas: 
+
+Meskipun memberikan dorongan, dampaknya diperkirakan relatif terbatas karena berbagai tantangan ekonomi yang ada. 
+
+Mekanisme kerja: 
+
+Stimulus dapat berupa bantuan sosial, subsidi upah, atau insentif lainnya yang memungkinkan masyarakat untuk berbelanja, yang pada gilirannya akan menggerakkan aktivitas ekonomi. 
+
+Tujuan jangka pendek: 
+
+Selain mendorong pertumbuhan, stimulus juga dapat memiliki tujuan seperti menyelamatkan orang dari kemiskinan dan mencegah pengangguran.</p>
+      <a href="H" class="nav-link">di baca 300 kali</a>
+              
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselNews" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselNews" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+              
+              
+          </div>
+       <div class="col-md-4">
+        <div class="card p-3 bg-info h-100">
+                  <h4 class="text-center text-light">Berita Populer</h4>
+  <a href="" class="btn btn-light mb-1 p-3">
+            Sifat stimulus yang jangka pendek</a>
+  <a href="" class="btn btn-light mb-1 p-3"> 
+            Masalah struktural yang tidak tersentuh</a>
+  <a href="" class="btn btn-light mb-1 p-3">
+            Jangkauan stimulus yang tidak merata</a>
+             
+  <a href="" class="btn btn-light mb-1 p-3">
+            Perilaku masyarakat yang cenderung menabung atau membayar utang</a>
+  <a href="" class="btn btn-light mb-1 p-3"> 
+           Pengawasan yang tidak optimal</a>
+               </div>
+       
+          </div>
+          <div class="container">
+           <div class="row">
+         
+          </div>
+          </div>
+          <!-- FOOTER -->
+  <footer class="bg-dark text-light">
+    <div class="container py-3">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>Menit.com</h5>
+          <p>Portal berita terpercaya yang menyajikan informasi terkini, akurat, dan mendalam dari berbagai bidang.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Kategori</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="nav-link">Nasional</a></li>
+            <li><a href="#" class="nav-link">Internasional</a></li>
+            <li><a href="#" class="nav-link">Teknologi</a></li>
+            <li><a href="#" class="nav-link">Olahraga</a></li>
+            <li><a href="#" class="nav-link">Hiburan</a></li>
+          </ul>
+        </div>
+    
+        <div class="col-md-4">
+          <h5>Kontak</h5>   <p>Email:redaksi@menit.com<br>Telepon: +62 812 3456 7890</p>
+          <div>
+<a href="#"class="me-3">Facebook</a>
+<a href="#"class="me-3">Twitter</a>
+<a href="#">Instagram</a>
+          </div>
+        </div>
+      </div>
+      <hr>
+<p class="text-center mb-0">©️ 2025 Menit.com. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#" style="font-size:30px">Menit.com</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNews" aria-controls="navbarNews" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNews">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Nasional</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Internasional</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Olahraga</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Teknologi</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Hiburan</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- MARQUEE BAR -->
+  <div class="bg-danger text-white py-2">
+    <div class="container d-flex justify-content-between align-items-center">
+      <marquee behavior="scroll" direction="left" class="fw-semibold">
+        [Populer] Berita Kebijakan ekonomi baru 2025.</marquee>
+      <div id="clock" class="fw-bold px-2 text-end" style="width:300px"></div>
+    </div>
+  </div>
+  
+  <script>
+    // Menampilkan jam real-time
+    setInterval(() => {
+      const now = new Date();
+      document.getElementById('clock').textContent = now.toLocaleString('id-ID');
+    }, 1000);
+  </script>
+  
+  <div class="container">
+      <div class="row">
+          <div class="col-md-8">
+              <h3>Berita Kebijakan ekonomi baru 2025.</h3>
+              <small>Kamis, 16 Oktober 2025 07:00:00 By.Admin</small>
+              <img src="images/gambarbke5.jpg" class="img-thumbnail" alt="Kebijakan Ekonomi Baru 2025">
+           <p>Kebijakan ekonomi baru 2025 berfokus pada pendorong pertumbuhan dan pemerataan ekonomi, melalui stimulus fiskal untuk UMKM dan sektor padat karya (seperti insentif PPh 21 dan subsidi iuran jaminan sosial), serta kebijakan moneter dan fiskal untuk mendukung investasi, khususnya di sektor Energi Baru Terbarukan (EBT) dan revitalisasi lahan.</p>
+           <p>Kebijakan Fiskal dan Stimulus
+
+Stimulus di sektor padat karya:
+
+Kelanjutan insentif Pajak Penghasilan (PPh) 21 Ditanggung Pemerintah (DTP) untuk sektor pariwisata, hotel, restoran, dan kafe. 
+
+Pemberian bantuan pangan berupa 10 kg beras per bulan untuk Oktober dan November 2025. 
+
+Perluasan jaminan sosial:
+
+Subsidi iuran Jaminan Kecelakaan Kerja (JKK) dan Jaminan Kematian (JKM) sebesar 50% untuk pekerja bukan penerima upah seperti pengemudi ojek daring, sopir, dan kurir. 
+
+Pemerintah juga berencana menanggung 50% iuran Jaminan Hari Tua (JHT). 
+
+Pendukung investasi:
+
+Pemerintah akan memperkuat strategi fiskal dengan fokus pada efisiensi anggaran, percepatan belanja, dan stimulus likuiditas. 
+
+Pembentukan tim akselerasi program prioritas yang dipimpin Menko Perekonomian dan Menko Pangan untuk mempercepat program-program strategis. 
+
+Kebijakan Moneter
+
+Kebijakan stabilisasi:
+
+Bank Indonesia (BI) mempertahankan suku bunga acuan (BI-Rate) di level 4,75%.
+
+Meneruskan stimulus makroprudensial untuk mendorong pertumbuhan kredit.
+
+Mendorong penurunan suku bunga perbankan seiring dengan relaksasi kebijakan moneter. 
+
+Ekonomi Hijau
+
+Pengembangan EBT:
+
+Pemerintah berkomitmen terhadap pengembangan Energi Baru Terbarukan (EBT) sebagai motor ekonomi baru.
+
+Telah meresmikan puluhan pembangkit listrik EBT dengan kapasitas besar, termasuk PLTS dan PLT Panas Bumi.
+
+Sinergi ekonomi dan ekologi:
+
+Program EBT diyakini dapat menciptakan multiplier effect terhadap perekonomian daerah, salah satunya melalui PLTS komunal. 
+
+Pertumbuhan Ekonomi
+
+Pencapaian Triwulan II 2025:
+
+Pertumbuhan ekonomi Indonesia tercatat sebesar 5,12% (y.o.y). 
+
+Didukung oleh konsumsi, investasi, dan ekspor. 
+
+Tantangan:
+
+Beberapa data menunjukkan perlambatan pertumbuhan pada kuartal pertama 2025 karena pelemahan konsumsi rumah tangga dan penurunan investasi serta belanja pemerintah.</p>
+      <a href="H" class="nav-link">di baca 300 kali</a>
+              
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselNews" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselNews" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+              
+              
+          </div>
+       <div class="col-md-4">
+        <div class="card p-3 bg-info h-100">
+                  <h4 class="text-center text-light">Berita Populer</h4>
+  <a href="" class="btn btn-light mb-1 p-3">
+Revisi target pertumbuhan ekonomi:
+Presiden Prabowo merevisi target pertumbuhan ekonomi 2025 menjadi 5,3%, yang sebelumnya ditetapkan pada rentang 5,3%-5,6% oleh pemerintahan sebelumnya.</a>
+  <a href="" class="btn btn-light mb-1 p-3"> 
+            Paket stimulus ekonomi:
+Pemerintah meluncurkan program Paket Ekonomi 2025 untuk mendorong pertumbuhan dan penyerapan tenaga kerja.</a>
+  <a href="" class="btn btn-light mb-1 p-3">
+            Kebijakan fiskal:
+Pemerintah memproyeksikan defisit Anggaran Pendapatan dan Belanja Negara (APBN) 2025 akan melebar menjadi 2,78% terhadap PDB, lebih tinggi dari target awal.</a>
+ <a href="" class="btn btn-light mb-1 p-3">
+            Kebijakan moneter:
+Bank Indonesia menahan suku bunga acuan (BI-Rate) di level 4,75% pada Oktober 2025 untuk menjaga stabilitas nilai tukar rupiah dan mengendalikan inflasi.</a>
+  <a href="" class="btn btn-light mb-1 p-3"> 
+             Fokus pada ekonomi hijau:
+Pemerintahan baru berkomitmen untuk mengembangkan ekonomi hijau, salah satunya dengan penerbitan Peraturan Presiden (Perpres) 110/2025.</a>
+               </div>
+       
+          </div>
+          <div class="container">
+           <div class="row">
+         
+          </div>
+          </div>
+          <!-- FOOTER -->
+  <footer class="bg-dark text-light">
+    <div class="container py-3">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>Menit.com</h5>
+          <p>Portal berita terpercaya yang menyajikan informasi terkini, akurat, dan mendalam dari berbagai bidang.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Kategori</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="nav-link">Nasional</a></li>
+            <li><a href="#" class="nav-link">Internasional</a></li>
+            <li><a href="#" class="nav-link">Teknologi</a></li>
+            <li><a href="#" class="nav-link">Olahraga</a></li>
+            <li><a href="#" class="nav-link">Hiburan</a></li>
+          </ul>
+        </div>
+    
+        <div class="col-md-4">
+          <h5>Kontak</h5>   <p>Email:redaksi@menit.com<br>Telepon: +62 812 3456 7890</p>
+          <div>
+<a href="#"class="me-3">Facebook</a>
+<a href="#"class="me-3">Twitter</a>
+<a href="#">Instagram</a>
+          </div>
+        </div>
+      </div>
+      <hr>
+<p class="text-center mb-0">©️ 2025 Menit.com. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
